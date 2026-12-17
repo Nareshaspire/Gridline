@@ -1,0 +1,6 @@
+{
+  "name": "Gridline Tic-Tac-Toe",
+  "description": "Turn-based Tic-Tac-Toe with Minimax AI, shareable multiplayer rooms, and event-sourced turn history and rollback.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
